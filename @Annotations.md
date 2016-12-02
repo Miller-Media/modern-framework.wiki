@@ -20,7 +20,7 @@ class MyPlugin extends \Modern\Wordpress\Plugin
 	 */
 	public function anyNameYouWant()
 	{
-		// this code gets run when wordpress does the 'init' action!
+		// we want this code to run when wordpress does the 'init' action!
 	}
 }
 ```  
