@@ -1,30 +1,30 @@
 ## Framework Annotations
 
-* [Annotations](Annotations.md)
+* [Annotations](@Annotations)
     * **Supported Annotations: Class Methods**
-    * [@Wordpress\Action](Annotations.md#wordpressaction)
-    * [@Wordpress\Filter](Annotations.md#wordpressfilter)
-    * [@Wordpress\Shortcode](Annotations.md#wordpressshortcode)
-    * [@Wordpress\AjaxHandler](Annotations.md#wordpressajaxhandler)
+    * [@Wordpress\Action](@Annotations#wordpressaction)
+    * [@Wordpress\Filter](@Annotations#wordpressfilter)
+    * [@Wordpress\Shortcode](@Annotations#wordpressshortcode)
+    * [@Wordpress\AjaxHandler](@Annotations#wordpressajaxhandler)
     * **Supported Annotations: Class Properties**
-    * [@Wordpress\PostType](Annotations.md#wordpressposttype)
-    * [@Wordpress\Script](Annotations.md#wordpressscript)
-    * [@Wordpress\Stylesheet](Annotations.md#wordpressstylesheet)
+    * [@Wordpress\PostType](@Annotations#wordpressposttype)
+    * [@Wordpress\Script](@Annotations#wordpressscript)
+    * [@Wordpress\Stylesheet](@Annotations#wordpressstylesheet)
     * **Supported Annotations: Classes**
-    * [@Wordpress\Options](Annotations.md#wordpressoptions)
-    * [@Wordpress\OptionsSection](Annotations.md#wordpressoptionssection)
-    * [@Wordpress\OptionsField](Annotations.md#wordpressoptionsfield)
+    * [@Wordpress\Options](@Annotations#wordpressoptions)
+    * [@Wordpress\OptionsSection](@Annotations#wordpressoptionssection)
+    * [@Wordpress\OptionsField](@Annotations#wordpressoptionsfield)
 
 ## Framework Classes
 
 **Namespace**: `\Modern\Wordpress`
 
-* [\Framework](Modern-Wordpress-Framework.md)
-* [\Plugin](Modern-Wordpress-Plugin.md)
-    * [\Widget](Modern-Wordpress-Plugin-Widget.md)
-    * [\Settings](Modern-Wordpress-Plugin-Settings.md)
-* [\Annotation](Modern-Wordpress-Annotation.md)
-* [\CLI](Modern-Wordpress-CLI.md)
+* [\Framework](~-Framework)
+* [\Plugin](~-Plugin)
+    * [\Widget](~-Plugin-Widget)
+    * [\Settings](~-Plugin-Settings)
+* [\Annotation](~-Annotation)
+* [\CLI](~-CLI)
 * \Pattern
-    * [\Singleton](Modern-Wordpress-Pattern-Singleton.md)
+    * [\Singleton](~-Pattern-Singleton)
 
