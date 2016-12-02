@@ -11,15 +11,16 @@ namespace MyNamespace\MyPackage;
 class MyPlugin extends \Modern\Wordpress\Plugin
 {
 	/**
-	 * Wordpress Init
-	 *
+	 * We want to do this after wordpress initializes
+	 * so we simply add an annotation that documents it.
+	 * 
 	 * @Wordpress\Action( for="init" )
 	 *
 	 * @return void
 	 */
-	public function wordpressInitialized()
+	public function anyNameYouWant()
 	{
-		// run this code when wordpress does the 'init' action
+		// this code gets run when wordpress does the 'init' action!
 	}
 }
 ```  
