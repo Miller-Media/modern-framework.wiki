@@ -40,6 +40,21 @@ $framework = \Modern\Wordpress\Framework::instance();
 $framework->attach( $myPlugin );
 ```
 
+## Table Of Contents
+**Supported Annotations: Class Methods**
+* [@Wordpress\Action](#wordpressaction)
+* [@Wordpress\Filter](#wordpressfilter)
+* [@Wordpress\Shortcode](#wordpressshortcode)
+* [@Wordpress\AjaxHandler](#wordpressajaxhandler)
+**Supported Annotations: Class Properties**
+* [@Wordpress\PostType](#wordpressposttype)
+* [@Wordpress\Script](#wordpressscript)
+* [@Wordpress\Stylesheet](#wordpressstylesheet)
+**Supported Annotations: Classes**
+* [@Wordpress\Options](#wordpressoptions)
+* [@Wordpress\OptionsSection](#wordpressoptionssection)
+* [@Wordpress\OptionsField](#wordpressoptionsfield)
+
 Supported Annotations: Class Methods
 ====================================
 
