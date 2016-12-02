@@ -1,7 +1,7 @@
 Annotations
 ===========
 
-The modern wordpress framework leverages the annotation reading library from the [Doctrine Project](http://www.doctrine-project.org/) to read docblocks on classes, methods, and properties that you create. This allows the framework to automatially register your methods to core wordpress based on the documentation you write.
+The modern wordpress framework leverages the annotation reading library from the [Doctrine Project](http://www.doctrine-project.org/) to read docblocks on classes, methods, and properties. This allows the framework to automatially register your methods to core wordpress based on the documentation you write.
 
 **Example #1: Adding a function to the core wordpress '*init*' action**
 
