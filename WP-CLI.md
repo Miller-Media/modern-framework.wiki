@@ -43,4 +43,20 @@ Creating plugin...
 Plugin successfully created in 'acmecompany-gizmo'.
 ```
 
-<br>
+## Add a new plugin class
+Add new classes to your plugin to keep your features organized. This command makes it a quick task to add a correctly namespaced and prepared class to your /classes directory.
+```
+$ wp mwp add-class
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to add to
+> &lt;name&gt; : The name of the new class (namespaced relative to the plugin)
+
+**Example**
+```
+$ wp mwp add-class acmecompany-gizmo Utility\Helper
+
+Creating new plugin class file...
+Class added successfully.
+```
+
