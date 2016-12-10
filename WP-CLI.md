@@ -1,4 +1,4 @@
-You can manage your modern wordpress plugins from the WP CLI command line. All functions are accessed through the:<br> `$ wp mwp` command prefix.
+You can manage your modern wordpress plugins from WP CLI. All functions are accessed through the:<br> `$ wp mwp` command prefix.
 
 ## Download/update the boilerplate
 In order to create new plugins from the command line, you must first download a boilerplate package that can be customized by the command line tool. This command will download the specified boilerplate plugin into the /modern-wordpress/boilerplate directory, which will then be used as a template when creating new plugins.
