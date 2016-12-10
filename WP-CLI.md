@@ -1,0 +1,1 @@
+You can manage your modern wordpress plugins from the WP CLI command line. The following commands are available:
