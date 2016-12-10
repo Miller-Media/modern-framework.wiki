@@ -43,13 +43,13 @@ Creating plugin...
 Plugin successfully created in 'acmecompany-gizmo'.
 ```
 
-## Add a new plugin class
+## Add a new PHP class
 Add new classes to your plugin to keep your features organized. This command makes it a quick task to add a correctly namespaced and prepared class to your /classes directory.
 ```
 $ wp mwp add-class
 ```
 *Required Params*
-> &lt;slug&gt; : The slug (directory) of the plugin to add to
+> &lt;slug&gt; : The slug (directory) of the plugin to add to<br>
 > &lt;name&gt; : The name of the new class (namespaced relative to the plugin)
 
 **Example**
@@ -58,5 +58,39 @@ $ wp mwp add-class acmecompany-gizmo Utility\Helper
 
 Creating new plugin class file...
 Class added successfully.
+```
+
+## Add a new Javascript module
+Add new javascript modules to separate front end functionality into individual packages. This command makes it easy to add new javascript files to your plugin.
+```
+$ wp mwp add-js
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to add to<br>
+> &lt;name&gt; : The name of the new javascript file
+
+**Example**
+```
+$ wp mwp add-js acmecompany-gizmo user-interface.js
+
+Creating new javascript module...
+Javascript module added succesfully.
+```
+
+## Add a new CSS stylesheet
+Add new css stylesheets to your plugin to separate out style sets. This command makes it easy to add new css stylesheet files to your plugin.
+```
+$ wp mwp add-css
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to add to<br>
+> &lt;name&gt; : The name of the new css stylesheet file
+
+**Example**
+```
+$ wp mwp add-css acmecompany-gizmo user-interface.css
+
+Creating new css stylesheet...
+Stylesheet added successfully.
 ```
 
