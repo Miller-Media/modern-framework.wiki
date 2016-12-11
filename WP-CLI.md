@@ -94,3 +94,23 @@ Creating new css stylesheet...
 Stylesheet added successfully.
 ```
 
+## Update the plugin meta data file
+The plugin meta data file `plugin-dir/data/plugin-meta.php` holds information about your plugin which is used when creating new plugin files. It is saved automatically when you create or build your plugin, but can be updated manually via the WP CLI.
+```
+$ wp mwp update-meta
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to update the meta data for<br>
+
+*Optional Params*
+> --auto-update : Flag used to automatically set meta data based on the contents of the plugin header.<br>
+> --filename=&lt;filename&gt; : The filename of the plugin to read meta data from (Default: plugin.php)
+> --key=&lt;value&gt; : Set any arbitrary key/value in your plugin meta data.
+
+**Example**
+```
+$ wp mwp update-meta acmecompany-gizmo --auto-update --vendor="Acme Company Inc."
+
+Meta data successfully updated.
+```
+
