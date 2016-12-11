@@ -123,7 +123,7 @@ $ wp mwp build-plugin
 > &lt;slug&gt; : The slug (directory) of the plugin to build a release package for<br>
 
 *Optional Params*
-> --version-update=&lt;version&gt; : An explicit version number, or ('major','minor','point')
+> --version-update=&lt;version&gt; : An explicit version number, or auto-increment by using =(major, minor, point, patch)
 
 **Note:** If no --version-update is specified, the current plugin version will be rebuilt and there will be no version change. Built release packages are placed into the `/builds` directory of your plugin.
 
