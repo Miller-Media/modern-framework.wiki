@@ -105,7 +105,7 @@ $ wp mwp update-meta
 *Optional Params*
 > --auto-update : Flag used to automatically set meta data based on plugin header contents.<br>
 > --filename=&lt;filename&gt; : The filename to read meta data from (Default: plugin.php)<br>
-> --key=&lt;value&gt; : Set any arbitrary key/value in your plugin meta data.
+> --&lt;key&gt;=&lt;value&gt; : Set any arbitrary key/value in your plugin meta data.
 
 **Example**
 ```
