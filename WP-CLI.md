@@ -103,8 +103,8 @@ $ wp mwp update-meta
 > &lt;slug&gt; : The slug (directory) of the plugin to update the meta data for<br>
 
 *Optional Params*
-> --auto-update : Flag used to automatically set meta data based on the contents of the plugin header.<br>
-> --filename=&lt;filename&gt; : The filename of the plugin to read meta data from (Default: plugin.php)
+> --auto-update : Flag used to automatically set meta data based on plugin header contents.<br>
+> --filename=&lt;filename&gt; : The filename to read meta data from (Default: plugin.php)<br>
 > --key=&lt;value&gt; : Set any arbitrary key/value in your plugin meta data.
 
 **Example**
