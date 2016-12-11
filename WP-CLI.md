@@ -114,3 +114,24 @@ $ wp mwp update-meta acmecompany-gizmo --auto-update --vendor="Acme Company Inc.
 Meta data successfully updated.
 ```
 
+## Build a release package for a plugin
+When it is time to release a new version of the plugin, you can use the WP CLI to automatically update your plugin version and build a release package (zip file), which contains your production plugin files. You can specify which files from your development plugin folder should be ignored when building the release package via the `.buildignore` file in your plugin directory.
+```
+$ wp mwp build-plugin
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to build a release package for<br>
+
+*Optional Params*
+> --version-update=&lt;version&gt; : An explicit version number, or ('major','minor','point')
+
+**Note:** If no --version-update is specified, the current plugin version will be rebuilt and there will be no version change. Built release packages are placed into the `/builds` directory of your plugin.
+
+**Example**
+```
+$ wp mwp build-plugin acmecompany-gizmo --version-update=minor
+
+Building release package... acmecompany-gizmo-0.1.0.zip
+Plugin package successfully built.
+```
+
