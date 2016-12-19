@@ -94,6 +94,23 @@ Creating new css stylesheet...
 Stylesheet added successfully.
 ```
 
+## Add a new HTML template
+Add new html templates to your plugin to make your html re-usable. This command makes it easy to add new template files to your plugin.
+```
+$ wp mwp add-template
+```
+*Required Params*
+> &lt;slug&gt; : The slug (directory) of the plugin to add to<br>
+> &lt;name&gt; : The name of the new template file (subdirectories will be automatically created)
+
+**Example**
+```
+$ wp mwp add-css acmecompany-gizmo subdir/subdir2/template-name
+
+Creating new template snippet...
+Template added successfully.
+```
+
 ## Update the plugin meta data file
 The plugin meta data file `plugin-dir/data/plugin-meta.php` holds information about your plugin which is used when creating new plugin files. It is saved automatically when you create or build your plugin, but can be updated manually via the WP CLI.
 ```
