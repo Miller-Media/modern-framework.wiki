@@ -258,7 +258,8 @@ Using this annotation will register a script from your plugin to be used on word
 > `deps={"jquery"}`: (optional) / {*default: {}*} - Array of the names of any dependencies that this script has<br>
 > `ver=false`: (optional) / {*default: false*} - String specifying script version number, or false to generate automatically<br>
 > `footer=false`: (optional) / {*default: false*} - Whether to enqueue the script in the footer of the page instead of in the head<br>
-> `always=false`: (optional) / {*default: false*} - If set to true, this script will be included on every page on the site automatically. Otherwise, you must issue the command to use the script at some other point in your code.
+> `always=false`: (optional) / {*default: false*} - If set to true, this script will be included on every page on the site automatically. Otherwise, you must issue the command to use the script at some other point in your code.<br>
+> `handle="script-name"`: (optional) - You can manually specify a handle for your script to use as a dependency
 
 **Example**:
 ```php
