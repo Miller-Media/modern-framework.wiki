@@ -74,7 +74,8 @@ Using this annotation will add your function as a callback for a core wordpress 
 **Params**:
 > `for="action_name"`: (required) - The core wordpress action to attach the method to<br>
 > `priority=10`: (optional) / {*default: 10*} - The priority of your callback<br>
-> `args=1`: (optional) / {*default: 1*} - The number of arguments your callback expects
+> `args=1`: (optional) / {*default: 1*} - The number of arguments your callback expects<br>
+> `output=true`: (optional) / {*default: false*} - Automatically output the return value of your method
 
 **Example**:
 ```php
