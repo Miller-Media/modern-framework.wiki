@@ -190,10 +190,10 @@ Using this annotation will create a new admin page in the WP Admin.
 > `menu="Menu Title"`: (required) - The menu link title<br>
 > `slug="pageslug"`: (required) - The slug used in the url to access this page<br>
 > `capability="manage_options"` : (optional) / default: 'manage_options' - Capability required to access the page<br>
-> `icon="admin-page"` : (optional) / default: 'none' - The menu link icon to use
-> `position=0` : (optional) / default: null - The ordering position of the menu link
-> `type="menu" : (optional) / default: 'menu' - The type of menu ( menu, submenu, dashboard, posts, media, pages, comments, theme, plugins, users, tools, settings) 
-> `parent
+> `icon="admin-page"` : (optional) / default: 'none' - The menu link icon to use<br>
+> `position=0` : (optional) / default: null - The ordering position of the menu link<br>
+> `type="menu" : (optional) / default: 'menu' - The type of menu ( menu, submenu, dashboard, posts, media, pages, comments, theme, plugins, users, tools, settings)<br>
+> `parent="parentslug"` : Only needed when menu type=submenu. This is the page slug of the parent menu item.
 
 The admin page annotation can be used on either a class itself or a method within a class. 
 
