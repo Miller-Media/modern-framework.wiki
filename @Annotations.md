@@ -212,10 +212,16 @@ class AdminPage extends \Modern\Wordpress\Pattern\Singleton
 {
     protected static $_instance;
 
+    // stuff to do when page is first accessed
     public function do_index()
     {
-	// echo the page content
-        echo "This is the admin page content!";
+        echo "Are you ready to get started?";
+    }
+
+    // stuff to do when do=hello in url
+    public function do_hello()
+    {
+        echo "Hello Dollie.";
     }
 }
 ```
@@ -224,14 +230,25 @@ class AdminPage extends \Modern\Wordpress\Pattern\Singleton
 class AdminPage
 {
     /**
-     * An admin page controller
+     * An admin page function
      *
      * @Wordpress\AdminPage( title="Admin Page", menu="Admin Page", slug="adminpage" )
      */
     public function adminPageContent()
     {
-	// echo the page content
-        echo "This is the admin page content!";
+        // stuff to do when page is first accessed
+        if ( ! isset( $_REQUEST[ 'do' ] ) or ! $_REQUEST[ 'do' ] )
+        {
+            echo "Are you ready to get started?";
+            return;
+        }
+
+	// stuff to do when do=hello 
+        if ( $_REQUEST[ 'do' ] = 'hello' )
+        {
+            echo "Hello Dollie.";
+            return;
+        }
     }
 }
 ```
