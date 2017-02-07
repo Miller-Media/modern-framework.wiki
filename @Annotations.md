@@ -183,7 +183,7 @@ public function respondWithUserID()
 #### @Wordpress\AdminPage
 
 `@Wordpress\AdminPage( title="Admin Page", menu="Admin Page", slug="adminpage" )`<br>
-Using this annotation will register your function as a callback for an ajax call. It can be configured to respond to both logged in and guest users.
+Using this annotation will create a new admin page in the WP Admin.
 
 **Params**:
 > `title="Page Title"`: (required) - The page tite<br>
