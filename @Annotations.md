@@ -46,9 +46,11 @@ $framework->attach( $myPlugin );
 * [@Wordpress\Filter](#wordpressfilter)
 * [@Wordpress\Shortcode](#wordpressshortcode)
 * [@Wordpress\AjaxHandler](#wordpressajaxhandler)
+* [@Wordpress\AdminPage](#wordpressadminpage)
 
 **Supported Annotations: Class Properties**
 
+* [@Wordpress\AdminPage](#wordpressadminpage)
 * [@Wordpress\PostType](#wordpressposttype)
 * [@Wordpress\Script](#wordpressscript)
 * [@Wordpress\Stylesheet](#wordpressstylesheet)
@@ -177,6 +179,64 @@ public function respondWithUserID()
 }
 ```
 ----------------------------------------
+
+#### @Wordpress\AdminPage
+
+`@Wordpress\AdminPage( title="Admin Page", menu="Admin Page", slug="adminpage" )`<br>
+Using this annotation will register your function as a callback for an ajax call. It can be configured to respond to both logged in and guest users.
+
+**Params**:
+> `title="Page Title"`: (required) - The page tite<br>
+> `menu="Menu Title"`: (required) - The menu link title<br>
+> `slug="pageslug"`: (required) - The slug used in the url to access this page<br>
+> `capability="manage_options"` : (optional) / default: 'manage_options' - Capability required to access the page<br>
+> `icon="admin-page"` : (optional) / default: 'none' - The menu link icon to use
+> `position=0` : (optional) / default: null - The ordering position of the menu link
+> `type="menu" : (optional) / default: 'menu' - The type of menu ( menu, submenu, dashboard, posts, media, pages, comments, theme, plugins, users, tools, settings) 
+> `parent
+
+The admin page annotation can be used on either a class itself or a method within a class. 
+
+When it is used on the class itself, the class becomes a page controller for the admin page. The default method that will be used to generate the page will be the do_index() method. If the url contains a &do=action parameter, the corresponding method (`do_action()`) on the class will be called to process and output the page. This allows you to have one admin page that can have various different screens all contained within the same class.
+
+When the annotation is used on a class method, then the page is routed to that method regardless of any parameters in the url.
+
+**Examples**:
+```php
+/**
+ * An admin page controller
+ *
+ * @Wordpress\AdminPage( title="Admin Page", menu="Admin Page", slug="adminpage" )
+ */
+class AdminPage extends \Modern\Wordpress\Pattern\Singleton
+{
+    protected static $_instance;
+
+    public function do_index()
+    {
+	// echo the page content
+        echo "This is the admin page content!";
+    }
+}
+```
+
+```php
+class AdminPage
+{
+    /**
+     * An admin page controller
+     *
+     * @Wordpress\AdminPage( title="Admin Page", menu="Admin Page", slug="adminpage" )
+     */
+    public function adminPageContent()
+    {
+	// echo the page content
+        echo "This is the admin page content!";
+    }
+}
+```
+----------------------------------------
+
 
 #### @Wordpress\Plugin
 
