@@ -105,7 +105,7 @@ $ wp mwp add-template
 
 **Example**
 ```
-$ wp mwp add-css acmecompany-gizmo subdir/subdir2/template-name
+$ wp mwp add-template acmecompany-gizmo subdir/subdir2/template-name
 
 Creating new template snippet...
 Template added successfully.
